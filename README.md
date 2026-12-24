@@ -245,11 +245,11 @@ Through this project, I explored and implemented:
 
 ## 👨‍💻 Author
 
-**[Your Name]**
+**[Adhi Narayan]**
 
 Generative AI Intern – Codomax
 
-GitHub: [Your GitHub Profile](YOUR_GITHUB_PROFILE_URL)
+GitHub: [Your GitHub Profile](https://github.com/toji166)
 
 ---
 
